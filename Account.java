@@ -1,7 +1,10 @@
+import java.util.Scanner;
 public class Account {
     private String accountNumber;
     private String accountName;
     private double balance;
+
+    Scanner s = new Scanner(System.in);
 
     public Account(String accountNumber, String accountName, double balance) {
         this.accountNumber = accountNumber;
@@ -26,6 +29,15 @@ public class Account {
     }
 
     public void checkBalance() {
-        System.out.print(balance);
+        System.out.print(balance + "pesos");
+    }
+
+    public void deposit() {
+        System.out.print("How much would you like to deposit: ");
+        double depositedBalance = s.nextDouble();
+        getBalance();
+        balance = balance + depositedBalance;
+        System.out.println("You now have:");
+        checkBalance();
     }
 }
