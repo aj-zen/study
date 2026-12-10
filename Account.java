@@ -40,4 +40,13 @@ public class Account {
         System.out.println("You now have:");
         checkBalance();
     }
+
+    public void withdraw() {
+        System.out.println("How much would you like to withdraw: ");
+        try {
+            double withdrawedBalance = s.nextDouble();
+        } catch (java.lang.Exception e) {
+            System.out.println("You cannot exceed your balance.");
+        }
+    }
 }
